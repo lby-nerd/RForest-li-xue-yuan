@@ -1,5 +1,8 @@
 # 理学院 学习资源
 
+> 🌲 主仓库 · [资源森林 RForest（GitHub）](https://github.com/geekChen01/Resources-Forest) ｜ [Gitee 镜像](https://gitee.com/OpenSourceWalker/Resources-Forest)
+
+
 ## 资源内容
 ```
 └── 数学物理方法基础/
